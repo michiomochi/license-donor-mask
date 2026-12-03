@@ -6,7 +6,7 @@ requires-python = ">=3.11"
 license = { file = "LICENSE" }
 # 本番処理の依存はこの 2 つだけ。ML モデル・OCR・クラウド API・ネットワークライブラリは使わない
 dependencies = [
-    "opencv-python-headless==5.0.0.93",
+    "opencv-python-headless==5.1.0.95",
     "numpy==2.4.6",
 ]
 
